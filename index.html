@@ -1,0 +1,851 @@
+-
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdelrahman Saied — Senior Backend Developer</title>
+
+    <!-- SEO & Open Graph -->
+    <meta name="description"
+        content="Senior Backend Developer with 4+ years building scalable Laravel APIs for clients across Egypt, Saudi Arabia, Kuwait & UAE." />
+    <meta name="keywords" content="Backend Developer, Laravel, PHP, REST API, MySQL, Docker, Alexandria Egypt" />
+    <meta name="author" content="Abdelrahman Saied Elfaky" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abdelrahman Saied — Senior Backend Developer" />
+    <meta property="og:description"
+        content="4+ years building scalable Laravel applications · RESTful APIs · Cloud & Docker" />
+    <meta property="og:image" content="photo.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Abdelrahman Saied — Senior Backend Developer" />
+    <meta name="twitter:description"
+        content="4+ years building scalable Laravel applications · RESTful APIs · Cloud & Docker" />
+    <meta name="twitter:image" content="photo.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ───────────── NAVBAR ───────────── -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo">AS<span class="logo-dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ───────────── HERO ───────────── -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-avatar-wrap">
+                <img src="photo.jpg" alt="Abdelrahman Saied" class="hero-avatar" />
+                <span class="avatar-ring"></span>
+            </div>
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-name">
+                Abdelrahman<br /><span class="accent">Saied Elfaky</span>
+            </h1>
+            <p class="hero-title">Senior Back-End Developer</p>
+            <p class="hero-sub">
+                4+ years building scalable Laravel applications · RESTful APIs · Cloud & Docker
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="Abdelrahman-Saied-CV.pdf" download class="btn btn-ghost btn-download">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" width="16" height="16" style="margin-right:.4rem;">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    Download CV
+                </a>
+                <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://www.linkedin.com/in/abdelrhman-saied" target="_blank" rel="noopener"
+                    aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                    </svg>
+                </a>
+                <a href="https://wa.me/201208347473" target="_blank" rel="noopener" aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                    </svg>
+                </a>
+                <a href="mailto:abdelrahmansaied992@gmail.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ───────────── ABOUT ───────────── -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-label">01 · About</div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Passionate about building<br /><span class="accent">impactful
+                            backends</span></h2>
+                    <p>I'm a Senior Backend Developer based in Alexandria, Egypt, with 4+ years of hands-on experience
+                        building scalable, production-grade Laravel applications for clients across the Middle East and
+                        beyond.</p>
+                    <p>I specialise in designing RESTful APIs, leading backend teams, integrating cloud services, and
+                        shipping clean, maintainable code using modern design patterns. I've delivered projects in Saudi
+                        Arabia, Kuwait, UAE, and Egypt — ranging from supply-chain platforms and LMS systems to
+                        e-commerce and WhatsApp marketing portals.</p>
+                    <div class="about-stats">
+                        <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Years
+                                Experience</span></div>
+                        <div class="stat"><span class="stat-num">8+</span><span class="stat-label">Products
+                                Shipped</span></div>
+                        <div class="stat"><span class="stat-num">4</span><span class="stat-label">Countries
+                                Served</span></div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="about-photo-card">
+                        <img src="photo.jpg" alt="Abdelrahman Saied" class="about-photo" />
+                        <div class="about-photo-badge">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
+                                <path
+                                    d="M17.657 5.304l-1.414 1.414A5.968 5.968 0 0012 5c-3.309 0-6 2.691-6 6 0 1.31.416 2.522 1.119 3.52L5.707 15.93A7.954 7.954 0 014 11c0-4.411 3.589-8 8-8 1.98 0 3.797.726 5.197 1.916l.46-.46 1.414 1.414-.414.414zM6.343 18.696l1.414-1.414A5.968 5.968 0 0012 19c3.309 0 6-2.691 6-6a5.968 5.968 0 00-1.718-4.157l1.414-1.414A7.954 7.954 0 0120 11c0 4.411-3.589 8-8 8a7.954 7.954 0 01-5.657-2.304z" />
+                            </svg>
+                            Alexandria, Egypt
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <h3>Education</h3>
+                        <ul class="edu-list">
+                            <li>
+                                <span class="edu-title">PHP Full Stack Diploma</span>
+                                <span class="edu-place">ITI · Oct 2020 – Feb 2021</span>
+                            </li>
+                            <li>
+                                <span class="edu-title">B.Sc. Computer Science</span>
+                                <span class="edu-place">Suez Canal University · 2016 – 2020</span>
+                            </li>
+                        </ul>
+                        <h3 style="margin-top:1.5rem;">Languages</h3>
+                        <ul class="lang-list">
+                            <li><span>Arabic</span><span class="lang-level native">Native</span></li>
+                            <li><span>English</span><span class="lang-level pro">Professional</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────── EXPERIENCE ───────────── -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-label">02 · Experience</div>
+            <h2 class="section-title">Where I've <span class="accent">worked</span></h2>
+            <div class="timeline">
+
+                <div class="timeline-item active">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="tl-header">
+                            <div>
+                                <h3 class="tl-role">Senior Backend Developer</h3>
+                                <a href="https://www.sahatvs.com/" target="_blank" rel="noopener"
+                                    class="tl-company">Sahat <svg class="link-icon" viewBox="0 0 16 16"
+                                        fill="currentColor">
+                                        <path
+                                            d="M8.636 3.5a.5.5 0 00-.5-.5H1.5A1.5 1.5 0 000 4.5v10A1.5 1.5 0 001.5 16h10a1.5 1.5 0 001.5-1.5V7.864a.5.5 0 00-1 0V14.5a.5.5 0 01-.5.5h-10a.5.5 0 01-.5-.5v-10a.5.5 0 01.5-.5h6.636a.5.5 0 00.5-.5z" />
+                                        <path
+                                            d="M16 .5a.5.5 0 00-.5-.5h-5a.5.5 0 000 1h3.793L6.146 9.146a.5.5 0 101.708 1.708L15 2.707V6.5a.5.5 0 001 0v-6z" />
+                                    </svg></a>
+                            </div>
+                            <span class="tl-date">Mar 2025 – Present</span>
+                        </div>
+                        <ul class="tl-list">
+                            <li>Designed and implemented RESTful APIs using Laravel 10+ and MySQL</li>
+                            <li>Led backend team and conducted code reviews for maintainability</li>
+                            <li>Integrated Docker for environment consistency and CI/CD pipeline</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="tl-header">
+                            <div>
+                                <h3 class="tl-role">Senior Backend Developer</h3>
+                                <a href="https://develop-kw.net/" target="_blank" rel="noopener"
+                                    class="tl-company">DevelopmentKW <svg class="link-icon" viewBox="0 0 16 16"
+                                        fill="currentColor">
+                                        <path
+                                            d="M8.636 3.5a.5.5 0 00-.5-.5H1.5A1.5 1.5 0 000 4.5v10A1.5 1.5 0 001.5 16h10a1.5 1.5 0 001.5-1.5V7.864a.5.5 0 00-1 0V14.5a.5.5 0 01-.5.5h-10a.5.5 0 01-.5-.5v-10a.5.5 0 01.5-.5h6.636a.5.5 0 00.5-.5z" />
+                                        <path
+                                            d="M16 .5a.5.5 0 00-.5-.5h-5a.5.5 0 000 1h3.793L6.146 9.146a.5.5 0 101.708 1.708L15 2.707V6.5a.5.5 0 001 0v-6z" />
+                                    </svg></a>
+                            </div>
+                            <span class="tl-date">May 2024 – Mar 2025</span>
+                        </div>
+                        <ul class="tl-list">
+                            <li>Built scalable solutions for clients in Kuwait</li>
+                            <li>Managed deployment of backend systems and API integrations</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="tl-header">
+                            <div>
+                                <h3 class="tl-role">Backend Developer</h3>
+                                <a href="https://stackdeans.com/" target="_blank" rel="noopener"
+                                    class="tl-company">Stackdeans <svg class="link-icon" viewBox="0 0 16 16"
+                                        fill="currentColor">
+                                        <path
+                                            d="M8.636 3.5a.5.5 0 00-.5-.5H1.5A1.5 1.5 0 000 4.5v10A1.5 1.5 0 001.5 16h10a1.5 1.5 0 001.5-1.5V7.864a.5.5 0 00-1 0V14.5a.5.5 0 01-.5.5h-10a.5.5 0 01-.5-.5v-10a.5.5 0 01.5-.5h6.636a.5.5 0 00.5-.5z" />
+                                        <path
+                                            d="M16 .5a.5.5 0 00-.5-.5h-5a.5.5 0 000 1h3.793L6.146 9.146a.5.5 0 101.708 1.708L15 2.707V6.5a.5.5 0 001 0v-6z" />
+                                    </svg></a>
+                            </div>
+                            <span class="tl-date">Jan 2023 – May 2024</span>
+                        </div>
+                        <ul class="tl-list">
+                            <li>Worked on multi-tenant applications using Laravel</li>
+                            <li>Wrote reusable modules and improved query performance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="tl-header">
+                            <div>
+                                <h3 class="tl-role">Backend Developer</h3>
+                                <span class="tl-company">Coappso</span>
+                            </div>
+                            <span class="tl-date">Apr 2022 – Dec 2022</span>
+                        </div>
+                        <ul class="tl-list">
+                            <li>Contributed to internal dashboard systems and reporting modules</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────── PROJECTS ───────────── -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-label">03 · Projects</div>
+            <h2 class="section-title">Things I've <span class="accent">built</span></h2>
+            <p class="section-sub">A selection of production projects shipped for clients across the Middle East.</p>
+
+            <div class="projects-grid">
+
+                <!-- Rayan -->
+                <article class="project-card featured">
+                    <div class="project-image">
+                        <div class="browser-frame">
+                            <div class="browser-bar">
+                                <span class="dot red"></span><span class="dot yellow"></span><span
+                                    class="dot green"></span>
+                                <span class="browser-url">rayan.sahatvs.com</span>
+                            </div>
+                            <img src="screenshots/rayan.png" alt="Rayan screenshot" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-country">🇸🇦 Saudi Arabia</span>
+                            <span class="project-type">Supply Chain</span>
+                        </div>
+                        <h3 class="project-title">Rayan</h3>
+                        <p class="project-desc">A comprehensive digital platform for managing and organising water
+                            supply operations during Hajj season. Features interactive heat maps, real-time GPS
+                            tracking, QR verification, and AI-powered analytics to optimise distribution to pilgrims.
+                        </p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>MySQL</span><span>AI</span><span>GPS</span><span>QR Code</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://rayan.sahatvs.com/" target="_blank" rel="noopener" class="proj-link web">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                </svg>
+                                Web
+                            </a>
+                            <a href="https://apps.apple.com/eg/app/rayan-ksa/id6746767499" target="_blank"
+                                rel="noopener" class="proj-link ios">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                                </svg>
+                                iOS
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=com.sahat.rayan" target="_blank"
+                                rel="noopener" class="proj-link android">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4483-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993 0 .5511-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396" />
+                                </svg>
+                                Android
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Dammg -->
+                <article class="project-card featured">
+                    <div class="project-image">
+                        <div class="browser-frame">
+                            <div class="browser-bar">
+                                <span class="dot red"></span><span class="dot yellow"></span><span
+                                    class="dot green"></span>
+                                <span class="browser-url">dammg.com</span>
+                            </div>
+                            <img src="screenshots/dammg.png" alt="Dammg screenshot" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-country">🇸🇦 Saudi Arabia</span>
+                            <span class="project-type">Health & Education</span>
+                        </div>
+                        <h3 class="project-title">Dammg</h3>
+                        <p class="project-desc">A digital platform designed to support children with disabilities and
+                            their families by connecting them with certified specialists, consultants, and educators.
+                            Provides educational programmes, digital products, and advisory services.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>MySQL</span><span>REST API</span><span>Mobile</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://dammg.com/" target="_blank" rel="noopener" class="proj-link web">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                </svg>
+                                Web
+                            </a>
+                            <a href="https://apps.apple.com/sg/app/dammg/id6753210834" target="_blank" rel="noopener"
+                                class="proj-link ios">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                                </svg>
+                                iOS
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=com.sahatvs.dammg" target="_blank"
+                                rel="noopener" class="proj-link android">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4483-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993 0 .5511-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396" />
+                                </svg>
+                                Android
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Royal Mind -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="browser-frame">
+                            <div class="browser-bar">
+                                <span class="dot red"></span><span class="dot yellow"></span><span
+                                    class="dot green"></span>
+                                <span class="browser-url">royal-mind.com</span>
+                            </div>
+                            <img src="screenshots/royalmind.png" alt="Royal Mind screenshot" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-country">🇰🇼 Kuwait</span>
+                            <span class="project-type">LMS · Podcast</span>
+                        </div>
+                        <h3 class="project-title">Royal Mind</h3>
+                        <p class="project-desc">Laravel-based platform offering celebrity podcast streaming and
+                            purchasable etiquette courses with a custom admin panel and secure payment integration.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>MySQL</span><span>Stripe</span><span>Admin Panel</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://www.royal-mind.com/" target="_blank" rel="noopener" class="proj-link web">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                </svg>
+                                Web
+                            </a>
+                            <a href="https://apps.apple.com/eg/app/royal-mind/id6502537182" target="_blank"
+                                rel="noopener" class="proj-link ios">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                                </svg>
+                                iOS
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=com.developkw.royalmind"
+                                target="_blank" rel="noopener" class="proj-link android">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4483-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993 0 .5511-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396" />
+                                </svg>
+                                Android
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- iLaundry -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="browser-frame">
+                            <div class="browser-bar">
+                                <span class="dot red"></span><span class="dot yellow"></span><span
+                                    class="dot green"></span>
+                                <span class="browser-url">ilaundry.ae</span>
+                            </div>
+                            <img src="screenshots/ilaundry.png" alt="iLaundry screenshot" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-country">🇦🇪 UAE</span>
+                            <span class="project-type">On-Demand Service</span>
+                        </div>
+                        <h3 class="project-title">iLaundry</h3>
+                        <p class="project-desc">Laundry service platform with backend logic for order tracking, user
+                            accounts, and a fully featured REST API powering the Android & iOS apps.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>REST API</span><span>MySQL</span><span>Mobile</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://apps.apple.com/ae/app/ilaundry-ae/id1666093908" target="_blank"
+                                rel="noopener" class="proj-link ios">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                                </svg>
+                                iOS
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=ae.stackdeans.ilaundry"
+                                target="_blank" rel="noopener" class="proj-link android">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4483-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993 0 .5511-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396" />
+                                </svg>
+                                Android
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ayady -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="browser-frame">
+                            <div class="browser-bar">
+                                <span class="dot red"></span><span class="dot yellow"></span><span
+                                    class="dot green"></span>
+                                <span class="browser-url">ayady.sa</span>
+                            </div>
+                            <img src="screenshots/ayady.png" alt="Ayady screenshot" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-country">🇸🇦 Saudi Arabia</span>
+                            <span class="project-type">Multi-Vendor Platform</span>
+                        </div>
+                        <h3 class="project-title">Ayady</h3>
+                        <p class="project-desc">Saudi Arabia's largest domestic worker CV database, connecting trusted
+                            recruitment companies on one unified platform. Features advanced filtering, instalment
+                            financing, and real-time order tracking.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>Next.js</span><span>MySQL</span><span>REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://ayady.sa/" target="_blank" rel="noopener" class="proj-link web">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                </svg>
+                                Web
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Instacar -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="browser-frame">
+                            <div class="browser-bar">
+                                <span class="dot red"></span><span class="dot yellow"></span><span
+                                    class="dot green"></span>
+                                <span class="browser-url">instacar.sa</span>
+                            </div>
+                            <img src="screenshots/instacar.png" alt="Instacar screenshot" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-country">🇸🇦 Saudi Arabia</span>
+                            <span class="project-type">Automotive Marketplace</span>
+                        </div>
+                        <h3 class="project-title">Instacar</h3>
+                        <p class="project-desc">Digital automotive marketplace enabling users to browse, search, and
+                            purchase new and certified used cars. Features 10-day return policy, door delivery, and
+                            streamlined electronic payments.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>MySQL</span><span>Payment Gateway</span><span>REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://instacar.sa/" target="_blank" rel="noopener" class="proj-link web">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                </svg>
+                                Web
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Pharma -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="browser-frame">
+                            <div class="browser-bar">
+                                <span class="dot red"></span><span class="dot yellow"></span><span
+                                    class="dot green"></span>
+                                <span class="browser-url">pharmaeportal.com</span>
+                            </div>
+                            <img src="screenshots/pharma.png" alt="Pharma Portal screenshot" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-country">🇪🇬 Egypt</span>
+                            <span class="project-type">WhatsApp Marketing</span>
+                        </div>
+                        <h3 class="project-title">Pharma Portal</h3>
+                        <p class="project-desc">Platform allowing pharmaceutical professionals to control and monitor
+                            WhatsApp marketing campaigns, manage client interactions, and ensure timely delivery of
+                            information and updates.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>WhatsApp API</span><span>MySQL</span><span>Dashboard</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://www.pharmaeportal.com/" target="_blank" rel="noopener"
+                                class="proj-link web">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                </svg>
+                                Web
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Layal Spark -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="browser-frame">
+                            <div class="browser-bar">
+                                <span class="dot red"></span><span class="dot yellow"></span><span
+                                    class="dot green"></span>
+                                <span class="browser-url">layalspark.com</span>
+                            </div>
+                            <img src="screenshots/layal.png" alt="Layal Spark screenshot" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-country">🇰🇼 Kuwait</span>
+                            <span class="project-type">LMS Platform</span>
+                        </div>
+                        <h3 class="project-title">Layal Spark</h3>
+                        <p class="project-desc">Learning Management System built with user management and course modules
+                            using Laravel and MySQL. Supports student enrolment, content delivery, and progress
+                            tracking.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>MySQL</span><span>LMS</span><span>REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="http://layalspark.com/" target="_blank" rel="noopener" class="proj-link web">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                </svg>
+                                Web
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────── SKILLS ───────────── -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-label">04 · Skills</div>
+            <h2 class="section-title">Technical <span class="accent">toolkit</span></h2>
+
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3 class="skill-group-title">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z" />
+                        </svg>
+                        Frameworks
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag primary">Laravel</span>
+                        <span class="skill-tag">Livewire</span>
+                        <span class="skill-tag">Filament</span>
+                        <span class="skill-tag">Nova</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3 class="skill-group-title">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.89 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z" />
+                        </svg>
+                        DevOps & Tools
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag primary">Docker</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">Nginx</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Redis</span>
+                        <span class="skill-tag">ElasticSearch</span>
+                        <span class="skill-tag">Sentry</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3 class="skill-group-title">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 11.5v-3h-2v3H9.5v-7H11v3h2v-3h1.5v7H15z" />
+                        </svg>
+                        Languages
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag primary">PHP</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3 class="skill-group-title">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 4H4c-1.11 0-2 .89-2 2v12c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm-1 14H5c-.55 0-1-.45-1-1V7c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v10c0 .55-.45 1-1 1z" />
+                        </svg>
+                        Payment Gateways
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Stripe</span>
+                        <span class="skill-tag">PayPal</span>
+                        <span class="skill-tag">MyFattorah</span>
+                        <span class="skill-tag">PayMob</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3 class="skill-group-title">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z" />
+                        </svg>
+                        Testing & APIs
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PHPUnit</span>
+                        <span class="skill-tag">Dusk</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Swagger</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">WebSockets</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3 class="skill-group-title">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" />
+                        </svg>
+                        Architecture
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Design Patterns</span>
+                        <span class="skill-tag">Multi-Tenant</span>
+                        <span class="skill-tag">Blade</span>
+                        <span class="skill-tag">jQuery</span>
+                        <span class="skill-tag">Ajax</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────── CONTACT ───────────── -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-label">05 · Contact</div>
+            <div class="contact-wrapper">
+                <div class="contact-text">
+                    <h2 class="section-title">Let's build<br /><span class="accent">something great</span></h2>
+                    <p>Whether you have a project in mind, a question, or just want to say hi — my inbox is always open.
+                    </p>
+                </div>
+                <div class="contact-cards">
+                    <button class="contact-card" id="copyEmailBtn" data-email="abdelrahmansaied992@gmail.com">
+                        <div class="cc-icon email-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                        </div>
+                        <div class="cc-body">
+                            <span class="cc-label">Email — click to copy</span>
+                            <span class="cc-value" id="copyEmailValue">abdelrahmansaied992@gmail.com</span>
+                        </div>
+                        <svg class="cc-arrow" id="copyEmailIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="9" y="9" width="13" height="13" rx="2" />
+                            <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+                        </svg>
+                    </button>
+
+                    <a href="https://wa.me/201208347473" target="_blank" rel="noopener" class="contact-card">
+                        <div class="cc-icon wa-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                            </svg>
+                        </div>
+                        <div class="cc-body">
+                            <span class="cc-label">WhatsApp</span>
+                            <span class="cc-value">+20 120 834 7473</span>
+                        </div>
+                        <svg class="cc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/abdelrhman-saied" target="_blank" rel="noopener"
+                        class="contact-card">
+                        <div class="cc-icon li-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </div>
+                        <div class="cc-body">
+                            <span class="cc-label">LinkedIn</span>
+                            <span class="cc-value">abdelrhman-saied</span>
+                        </div>
+                        <svg class="cc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────── FOOTER ───────────── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p class="footer-name">Abdelrahman Saied Elfaky</p>
+                <p class="footer-copy">Designed & built with ❤️ · © 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
