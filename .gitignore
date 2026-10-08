@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+.vercel/
+reports/*.json
+reports/*.html
+reports/*.png
+reports/*-log.txt
